@@ -31,7 +31,7 @@
     "markdownlint": "^0.38.0",
     "markdownlint-cli": "^0.48.0",
     "prettier": "^3.6.2",
-    "textlint": "^15.1.0",
+    "textlint": "^15.7.1",
     "textlint-filter-rule-comments": "^1.2.2",
     "textlint-rule-preset-ja-spacing": "^2.4.3",
     "textlint-rule-preset-ja-technical-writing": "^12.0.1"
